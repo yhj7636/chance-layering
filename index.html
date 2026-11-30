@@ -500,6 +500,8 @@ body.theme-wall .hdr{ background:rgba(239,237,230,.88); }
 .room-slot .stage{ touch-action:pan-y; }
 @media (max-width:620px){ .slot-readout dd{ font-size:13px; } .reel-win{ --cell:84px; } .room-title p:not(.mono-s){ font-size:14px; } }
 body{ word-break:keep-all; overflow-wrap:break-word; }
+p, dd, li, figcaption{ text-wrap:pretty; }
+h1, h2, h3, .pro-lede, .stmt blockquote p, .sec-note{ text-wrap:balance; }
 
 /* =========================================================
    v4 — two button families, one size
@@ -591,10 +593,9 @@ body{ word-break:keep-all; overflow-wrap:break-word; }
 <main data-page="prologue">
   <section class="pro-hero wrap">
     <div class="pro-hero-text">
-      <div class="pro-kicker mono-s"><span>Interactive Web Artwork</span><span>2026</span><span>PL.00 서문</span></div>
       <h1 class="pro-title" aria-label="우연을 레이어링하다"><span class="l1">우연을</span><span class="l2">레이어링</span><span class="l3">하다</span></h1>
       <p class="pro-lede">콘크리트, 철골, 글자 조각을 <em>우연에 맡겨 한 겹씩 쌓아</em> 한 장의 콜라주를 만들다.</p>
-      <p class="pro-sub">기계실에 놓인 네 대의 기계 중 하나를 골라 작동시키면 조각들이 화면 위에 쌓여 세상에 하나뿐인 작품이 됩니다. 완성된 작품은 보관소에 걸리고, 언제든 다시 한 층씩 분해해 볼 수 있습니다.</p>
+      <p class="pro-sub">기계실에 놓인 네 대의 기계 중 하나를 골라 작동시키면 조각들이 화면 위에 쌓여 세상에 하나뿐인 작품이 됩니다. 완성된 작품은 보관소에 걸리고, 언제든 다시 한&nbsp;층씩 분해해 볼 수 있습니다.</p>
       <div class="pro-cta"><a class="btn" href="#/machine">기계실 입장</a><a class="btn btn-ghost" href="#/archive">보관소 보기</a></div>
     </div>
     <figure class="pro-plate">
@@ -605,10 +606,10 @@ body{ word-break:keep-all; overflow-wrap:break-word; }
   </section>
 
   <section class="sec wrap stmt">
-    <p class="sec-no">STATEMENT — 작가 노트</p>
+    <p class="sec-no">STATEMENT</p>
     <blockquote class="reveal">
       <p>브루탈리즘 건축은 콘크리트와 철골을 <em>꾸미지 않고 거친 그대로</em> 드러냈습니다.</p>
-      <p>이 웹은 그 태도를 화면으로 가져옵니다. 그리드에 맞춰 깔끔하게 정리된 웹 대신, 조각의 배치를 <em>우연에 맡기고</em> 쌓인 결과를 다듬지 않은 채 그대로 보여 줍니다.</p>
+      <p>이 웹은 그 태도를 화면으로 가져옵니다.<br>그리드에 맞춰 깔끔하게 정리된 웹 대신, 조각의 배치를 <em>우연에 맡기고</em> 쌓인 결과를 다듬지 않은 채 그대로 보여 줍니다.</p>
     </blockquote>
   </section>
 
@@ -650,7 +651,7 @@ body{ word-break:keep-all; overflow-wrap:break-word; }
     <div class="sec-head"><p class="sec-no">05 — BACKGROUND</p><h2 class="sec-title">작품이 빌려 온<br>네 가지 생각</h2></div>
     <div class="ideas"><dl>
       <div class="reveal"><dt><span>BRUTALISM</span><b>브루탈리즘</b></dt><dd>1950~70년대 건축 경향으로, 콘크리트를 매끈하게 마감하지 않고 거친 표면 그대로 드러냈습니다. 이 작품의 재료(콘크리트, 철골)와 다듬지 않은 화면, 정돈되지 않은 결과를 그대로 보여 주는 태도가 모두 여기서 왔습니다.</dd></div>
-      <div class="reveal"><dt><span>DECONSTRUCTION</span><b>해체주의</b></dt><dd>완성된 구조를 다시 분해해 그 안이 어떻게 짜여 있는지 드러내는 사고방식입니다. 완성작을 층별로 뜯어 보는 ‘분해’ 기능이 이 생각을 따릅니다.</dd></div>
+      <div class="reveal"><dt><span>DECONSTRUCTION</span><b>해체주의</b></dt><dd>완성된 구조를 다시 분해해 그 안이 어떻게 짜여 있는지 드러내는 사고방식입니다.<br>완성작을 층별로 뜯어 보는 ‘분해’ 기능이 이 생각을 따릅니다.</dd></div>
       <div class="reveal"><dt><span>CHANCE</span><b>우연의 법칙</b></dt><dd>다다이스트 장 아르프(Jean Arp)는 종이 조각을 떨어뜨려 떨어진 자리 그대로 붙여 콜라주를 만들었다고 전해집니다. 슬롯, 크레인, 퇴적 기계는 이 ‘떨어뜨리기’를 코드로 옮긴 것입니다.</dd></div>
       <div class="reveal"><dt><span>DÉCOLLAGE</span><b>데콜라주</b></dt><dd>1950년대 파리의 작가들(레몽 앵스, 자크 빌레글레 등)은 거리에 겹겹이 붙은 포스터를 찢어 내 작품으로 만들었습니다. 쌓는 대신 벗겨 내는 레이어링 — 네 번째 기계의 출발점입니다.</dd></div>
     </dl></div>
